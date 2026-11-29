@@ -1,0 +1,45 @@
+{
+  "tldr": [
+    "Pinecone’s new PostgreSQL extension adds a different vector-search engine for teams that want to keep embeddings in Postgres.",
+    "Google’s MaxText adds long-context training strategies that reportedly support up to 14 million tokens on Cloud TPUs."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [],
+    "also": [
+      {
+        "title": "Switzerland confirms AI-agent cyberattacks on local organizations",
+        "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+        "summary": "Swiss authorities confirmed AI-agent cyberattacks against local organizations, though the report provides few operational details."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Pinecone open-sources a PostgreSQL extension for vector search",
+        "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "new",
+        "summary": "The new pg_pinecone extension adds vector search to existing pgvector columns without requiring a Pinecone account. Its IVF index uses RaBitQ quantization and applies filters during search, targeting selective queries where pgvector’s HNSW approach can be limited.",
+        "why": "If your embeddings already live in PostgreSQL, evaluate this against adding a separate vector database before choosing your retrieval architecture."
+      },
+      {
+        "title": "Google MaxText adds training support for contexts up to 14 million tokens",
+        "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "release",
+        "summary": "Google added four context-parallelism strategies to its open-source JAX training framework MaxText to address memory, compute, and communication bottlenecks in long-context training. The framework now supports context lengths up to 14 million tokens on Cloud TPUs.",
+        "why": "This matters if you train models on TPUs with very long contexts; it is a training capability, not a change to ordinary model serving."
+      }
+    ],
+    "also": [
+      {
+        "title": "CloudBolt is developing pod-level attribution for Kubernetes GPU costs",
+        "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+        "summary": "CloudBolt is working to show which Kubernetes pods are driving GPU spending, addressing the gap between a cloud bill and the workloads behind it."
+      }
+    ]
+  }
+}
