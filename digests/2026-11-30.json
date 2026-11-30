@@ -1,0 +1,48 @@
+{
+  "tldr": [
+    "Microsoft Foundry now links production traces and evaluations to an agent-improvement loop; the optimizer is still in preview.",
+    "DoorDash reports cutting LLM search costs by more than 98% by separating retrieval from reasoning, a pattern worth testing against your own workload.",
+    "Nvidia is adding compliance roles and tracking requirements for AI-chip exports, though the announcement does not indicate a direct change to Azure GPU availability."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Nvidia adds export-compliance roles and chip-tracking requirements",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "tag": "news",
+        "summary": "Nvidia says it will strengthen compliance, training and operations to combat chip smuggling and diversion, including new compliance, security and global-intelligence leadership roles.",
+        "why": "If you procure Nvidia hardware directly, account for tighter export-compliance checks; for Azure-hosted GPUs, continue to base capacity plans on Microsoft’s regional SKU availability."
+      }
+    ],
+    "also": [
+      {
+        "title": "Apple licenses publisher content to improve Siri’s current-affairs answers",
+        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "summary": "Apple has made commercial partnerships with major media brands and local outlets so Siri AI can use licensed past and real-time reporting."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Microsoft Foundry links production traces to an agent-optimization loop",
+        "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "preview",
+        "summary": "Foundry connects production traces, expert annotations and evaluations to an optimizer that proposes and ranks changes to agent instructions, skills and models. Insights are generally available; the optimizer and training options remain in preview.",
+        "why": "You can use production evidence to guide agent improvements, but keep the proposed changes in an evaluation and rollout workflow until the optimizer leaves preview."
+      },
+      {
+        "title": "DoorDash reports cutting LLM search costs by over 98% with decoupled retrieval",
+        "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "performance",
+        "summary": "DoorDash’s MCP-compatible gateway separates web retrieval from LLM reasoning and supports interchangeable search providers, caching, configurable retrieval depth and provider fallbacks; its query-intent evaluations found search costs fell by more than 98% with accuracy comparable to native search grounding.",
+        "why": "For search-grounded applications, benchmark a separate retrieval layer with caching against your current model-native grounding to see whether it lowers cost without hurting answer quality."
+      }
+    ],
+    "also": []
+  }
+}
