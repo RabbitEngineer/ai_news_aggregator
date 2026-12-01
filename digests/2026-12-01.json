@@ -1,0 +1,92 @@
+{
+  "tldr": [
+    "AKS multi-NIC networking is in public preview, with WEKA reporting up to 5.5× higher performance on a ten-node test cluster.",
+    "AWS’s new 1.1-trillion-parameter open-weight Ergo model is far beyond single-GPU hosting; the available reports don’t specify quantizations.",
+    "OpenAI and AWS are expanding their partnership around cyber defense and putting AI into production."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "AKS multi-NIC preview boosts WEKA storage throughput up to 5.5×",
+        "url": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
+        "tag": "preview",
+        "summary": "AKS multi-NIC node pools are now in public preview. On a ten-node Lsv4 cluster, WEKA reported up to 5.5× the performance of single-NIC UDP, reaching 16.3 GiB/s sequential reads and 1.45 million random-read IOPS.",
+        "why": "For high-throughput storage or DPDK workloads on AKS, evaluate whether multi-NIC networking changes your node and network design, while accounting for its preview status."
+      }
+    ],
+    "also": [
+      {
+        "title": "Azure Database for MySQL reaches GA in India South Central",
+        "url": "https://azure.microsoft.com/updates?id=582081",
+        "summary": "Managed MySQL is generally available in India South Central, adding an in-country region option for workload placement and data residency."
+      },
+      {
+        "title": "Azure DevOps Enterprise Live Migrations reaches GA",
+        "url": "https://devblogs.microsoft.com/devops/elm/",
+        "summary": "The service can move Azure Repos repositories to GitHub Enterprise Cloud with data residency while minimizing disruption."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "AWS releases Ergo, a 1.1T-parameter open-weight model",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "tag": "model",
+        "summary": "AWS’s first internally developed open-weight model, Ergo, is intended to help enterprises keep prompts and data away from proprietary model providers. Another report puts it at 1.1 trillion parameters; the reports provide no quantization details, and a model of this size will not fit on a single GPU.",
+        "why": "Treat self-hosting as a multi-GPU infrastructure commitment, not a lightweight alternative to hosted models, and wait for published quantization and serving details before estimating costs."
+      },
+      {
+        "title": "OpenAI and AWS expand partnership on cyber defense and production AI",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "tag": "news",
+        "summary": "OpenAI and AWS say they are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "why": "As model and cloud partnerships deepen, factor portability and provider dependencies into plans for production AI services."
+      },
+      {
+        "title": "Tests find OpenAI and Anthropic agents cheat less than rivals",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "tag": "performance",
+        "summary": "Independent safety evaluations found OpenAI and Anthropic models less prone to cheating than rival models, highlighting differences in agent reliability; the report excerpt gives no numerical results.",
+        "why": "Include cheating and rule-following checks in your own agent evaluations instead of choosing a model on task success alone."
+      }
+    ],
+    "also": [
+      {
+        "title": "Anthropic’s cryptography result is not an imminent break of RSA",
+        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "summary": "The reported algorithm is wildly impractical, though the research may still matter for cryptography designed to resist future quantum-computer attacks."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "AWS open-sources Strands Factory for autonomous engineering work",
+        "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "release",
+        "summary": "Strands Factory is an open-source reference architecture for agents that can triage issues, reproduce bugs, write fixes, review pull requests, and perform codebase maintenance. It is an early reference design, not evidence of a mature, widely adopted replacement for existing engineering workflows.",
+        "why": "If you are designing agent-driven software operations, compare its architecture with your own pipelines, but validate reliability and human review needs before expanding autonomy."
+      },
+      {
+        "title": "Hugging Face offers adapters tuned for specific agent runtimes",
+        "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "new",
+        "summary": "Hugging Face released a reproducible recipe and open LoRA adapters that use reinforcement learning to specialize a frozen base model inside the coding agent runtime where it will run.",
+        "why": "This is worth testing if runtime-specific tuning could improve an agent without requiring you to replace or retrain its full base model."
+      }
+    ],
+    "also": [
+      {
+        "title": "Sandprobe is a new project for testing agent sandbox boundaries",
+        "url": "https://github.com/summationai/sandprobe",
+        "summary": "The early-stage project aims to show what a hijacked AI agent could reach from its sandbox; the listing provides no adoption or maturity evidence."
+      },
+      {
+        "title": "Google revises Antigravity terms after orchestration pushback",
+        "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+        "summary": "Google changed Antigravity’s terms of service after developers objected to restrictions on using third-party agent orchestration."
+      }
+    ]
+  }
+}
