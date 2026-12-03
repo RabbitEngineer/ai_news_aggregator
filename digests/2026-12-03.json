@@ -1,0 +1,76 @@
+{
+  "tldr": [
+    "Azure’s routing appliance preview lets multiple appliances in one region share provisioned bandwidth, potentially changing how you size network capacity.",
+    "AWS is offering Claude inside customer datacenters through its managed AI Factories infrastructure, adding a new deployment option for data-residency-sensitive workloads.",
+    "Google says Gemini 4 Live responds three times faster than its predecessor, and its new video option can analyze a live camera feed or screen."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure previews shared bandwidth for virtual network routing appliances",
+        "url": "https://azure.microsoft.com/updates?id=582395",
+        "tag": "preview",
+        "summary": "The preview lets multiple Azure Virtual Network routing appliances in the same region share provisioned network bandwidth instead of reserving dedicated bandwidth for each appliance.",
+        "why": "Test shared capacity against your traffic patterns before production; it could reduce overprovisioning when several appliances do not peak at the same time."
+      }
+    ],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Gemini 4 Live adds faster voice responses and live video analysis",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "tag": "model",
+        "summary": "Google says Gemini 4 Live responds three times faster than the previous generation and is adding a proactive video option that lets developers analyze a live camera feed or screen.",
+        "why": "If you are comparing providers for real-time voice or video features, benchmark latency and streaming behavior against your workload before choosing a model."
+      },
+      {
+        "title": "OpenAI brings Dots to ChatGPT Plus for $20 a month",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "tag": "pricing",
+        "summary": "OpenAI is making its Dots agents available to ChatGPT Plus subscribers for $20 per month; they previously required Pro, starting at $100 per month, or higher-tier business plans.",
+        "why": "The lower entry price makes it cheaper to evaluate Dots for individual workflows, but it does not establish the controls or integration options needed for a managed enterprise deployment."
+      }
+    ],
+    "also": [
+      {
+        "title": "Major technology companies back faster post-quantum cryptography adoption",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly support faster adoption of NIST post-quantum cryptography standards."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "AWS makes Claude available inside customer datacenters",
+        "url": "https://thenewstack.io/claude-aws-on-prem/",
+        "tag": "new",
+        "summary": "AWS and Anthropic are making Claude available in customer datacenters through AWS’s managed AI Factories infrastructure, extending Claude beyond public-cloud hosting.",
+        "why": "For workloads with strict data-location requirements, this creates a new deployment path to assess; check the hardware, operational boundaries, and AWS dependencies before designing around it."
+      },
+      {
+        "title": "AWS Context reaches GA with shared data graphs for business agents",
+        "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "ga",
+        "summary": "AWS Context is generally available and builds shared graphs of organizational data, terminology, and rules for agents to query; AWS says graph creation and storage are free for eligible first-party database and analytics services.",
+        "why": "Evaluate whether a shared context graph can replace some duplicated prompt and skill definitions, while accounting for its dependence on eligible AWS data services."
+      },
+      {
+        "title": "AWS Greenlight checks agent policies with automated reasoning",
+        "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+        "tag": "new",
+        "summary": "AWS introduced Greenlight, which turns plain-language rules into policies that automated reasoning can verify for AI agents.",
+        "why": "Consider a pilot for high-risk agent actions, but validate how well your policies translate into verifiable rules before treating it as a safety control."
+      }
+    ],
+    "also": [
+      {
+        "title": "Cloudflare open-sources its Kitesurf browser engine for AI agents",
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Kitesurf is a Rust-and-WebAssembly browser engine for agents, released under Apache 2.0; it supports the Chrome DevTools Protocol and can run locally with Wrangler or on a Workers Paid plan."
+      }
+    ]
+  }
+}
