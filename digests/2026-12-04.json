@@ -1,0 +1,62 @@
+{
+  "tldr": [
+    "Azure Monitor’s managed OpenTelemetry collection is in preview, giving you a new option to evaluate for centralizing telemetry collection at scale.",
+    "A report says AI-assisted attacks can compress a company takeover to four hours, strengthening the case for runtime defenses alongside faster patching.",
+    "DigitalOcean’s GA microVMs can be paused without idle compute charges, offering a new cost model for isolated agent workloads."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure Monitor previews managed OpenTelemetry collection at scale",
+        "url": "https://azure.microsoft.com/updates?id=582683",
+        "tag": "preview",
+        "summary": "Azure Monitor pipeline now offers public-preview managed collection of OpenTelemetry data at scale, using the common standard for application telemetry.",
+        "why": "Evaluate it as an alternative to operating your own telemetry-collection layer, but validate the preview’s capabilities before relying on it in production."
+      }
+    ],
+    "also": [
+      {
+        "title": "Application Gateway can hide identifying server details",
+        "url": "https://azure.microsoft.com/updates?id=582734",
+        "summary": "Application Gateway is now generally available with controls to remove gateway-identifying details from the Server response header and default error pages."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Report says AI-assisted attacks can take over a company in four hours",
+        "url": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
+        "tag": "security",
+        "summary": "The report says AI is compressing the time from vulnerability discovery to exploitation from weeks to hours, with one company takeover described as taking four hours. It argues that patching remains essential but may need to be supplemented with runtime mitigation.",
+        "why": "Review whether your services can detect and contain attacks while a patch is being tested and deployed, rather than relying on patch cycles alone."
+      },
+      {
+        "title": "OpenAI outlines its approach to measuring model alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "tag": "news",
+        "summary": "OpenAI describes using static evaluations, monitoring during training and deployment, and adversarial audits to measure alignment, while noting the limits of each approach.",
+        "why": "Use this as a reminder to design safety checks across both pre-deployment testing and live operations, not just as a one-time model review."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "DigitalOcean makes resumable microVMs generally available",
+        "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "ga",
+        "summary": "DigitalOcean’s generally available microVMs provide isolated, on-demand environments for agent and coding workloads that can be paused and resumed without idle compute charges.",
+        "why": "Compare this pause-and-resume model with keeping worker VMs running when sizing the cost and isolation design for agent jobs."
+      }
+    ],
+    "also": [
+      {
+        "title": "Vercel lets coding agents invoke models through its AI Gateway",
+        "url": "https://thenewstack.io/vercel-mcp-inference-tools/",
+        "summary": "Claude Code, Codex, and other supported coding agents can call image, extraction, and scoring models through Vercel’s AI Gateway without an API key."
+      }
+    ]
+  }
+}
