@@ -1,0 +1,66 @@
+{
+  "tldr": [
+    "TSMC plans another $100B of U.S. investment, a major signal that chip supply expansion is continuing, though the added capacity will take time to arrive.",
+    "F5’s $700M purchase of Zenity highlights growing demand for controls that prevent AI agents from misusing enterprise data.",
+    "A study of 445 million work events reports that AI speeds up coding without speeding up software delivery, underscoring that review and release processes can remain the bottleneck."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "TSMC plans another $100B investment in U.S. chip manufacturing",
+        "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+        "tag": "news",
+        "summary": "TSMC announced an additional $100 billion for its U.S. operations, including a fifth fab at its Arizona campus near Phoenix.",
+        "why": "Treat this as a long-term signal of expanding chip supply, not near-term relief for GPU availability or pricing."
+      },
+      {
+        "title": "F5 to buy AI agent security company Zenity for $700M",
+        "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+        "tag": "news",
+        "summary": "F5 agreed to acquire Zenity, which focuses on preventing AI agents from misusing business data, for about $700 million.",
+        "why": "When designing agent deployments, account for data-access controls and monitoring as core production requirements, not optional add-ons."
+      },
+      {
+        "title": "Study of 445 million work events finds AI speeds coding, not shipping",
+        "url": "https://thenewstack.io/ai-coding-delivery-gap/",
+        "tag": "performance",
+        "summary": "A study examining 445 million work events reports that AI tools speed up coding, but that faster code production does not necessarily translate into faster software delivery.",
+        "why": "Don’t assume coding-agent productivity will shorten delivery timelines; plan capacity for testing, review, and release controls."
+      }
+    ],
+    "also": [
+      {
+        "title": "OpenAI reportedly reaches $50B in annualized revenue",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "summary": "OpenAI’s annualized revenue reportedly hovers around $50 billion, with quarterly revenue described as stagnant and a billing issue affecting its two new frontier models."
+      },
+      {
+        "title": "OpenAI offers eligible California agencies ChatGPT Enterprise with no platform fee",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "summary": "Eligible California state and local agencies can request ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Rex launches as a persistent terminal for AI coding agents",
+        "url": "https://thenewstack.io/rex-terminal-coding-agents/",
+        "tag": "new",
+        "summary": "Superlogical has opened Rex to the public; the terminal is designed to keep AI coding agents running after the user disconnects.",
+        "why": "Evaluate it if your coding agents need long-running sessions, but treat it as a newly public tool rather than an established production choice."
+      }
+    ],
+    "also": [
+      {
+        "title": "Claude Code now compacts sessions at 400K tokens by default",
+        "url": "https://thenewstack.io/claude-code-400k-autocompact/",
+        "summary": "Claude Code now automatically summarizes long sessions at 400K tokens instead of 1M, with an option to switch back."
+      }
+    ]
+  }
+}
