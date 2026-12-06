@@ -1,0 +1,42 @@
+{
+  "tldr": [
+    "OpenAI and Anthropic disclosed weaknesses in internet cryptography, but say they are not an immediate threat.",
+    "A comparison reports AWS Ergo performed similarly to GPT-6.2 Astra at twice the cost and 280% slower.",
+    "Anthropic says pauses can raise costs in long Claude coding sessions by affecting prompt caching."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "OpenAI and Anthropic say cryptography weaknesses pose no immediate threat",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "tag": "security",
+        "summary": "OpenAI and Anthropic jointly addressed newly identified weaknesses in internet cryptography and said they are not an immediate threat. The companies say they disclosed their findings to the US government.",
+        "why": "There is no stated need for an urgent design change, but track official advisories and assess your services’ exposure as more technical detail emerges."
+      },
+      {
+        "title": "AWS Ergo reportedly matches GPT-6.2 Astra at twice the cost and 280% slower",
+        "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+        "tag": "performance",
+        "summary": "A comparison of AWS’s new coding model Ergo and GPT-6.2 Astra reports nearly identical performance, with Ergo costing twice as much and taking 280% longer.",
+        "why": "Treat these results as a reason to benchmark your own coding workloads before selecting or budgeting for Ergo; the headline comparison alone may not predict your results."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Anthropic explains how breaks can raise Claude prompt-cache costs",
+        "url": "https://thenewstack.io/claude-prompt-cache-costs/",
+        "tag": "pricing",
+        "summary": "Anthropic says an eight-minute pause during a Claude Opus 5.5 coding session with 210,000 tokens of context can change the session’s prompt-cache costs.",
+        "why": "Include pauses and cache behavior in cost tests for long-running sessions; a workflow that looks cheap during continuous use may cost more when work is interrupted."
+      }
+    ],
+    "also": []
+  }
+}
