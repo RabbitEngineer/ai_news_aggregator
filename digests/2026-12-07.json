@@ -1,0 +1,79 @@
+{
+  "tldr": [
+    "Microsoft’s guidance on deterministic Azure operations agents is worth reviewing before granting agents permission to change production infrastructure.",
+    "OpenAI’s ad platform reportedly reached a $1 billion annualized revenue run rate in under 200 days, with an architecture that keeps ad selection separate from answer generation.",
+    "Datadog has open-sourced a PostgreSQL proxy that combines connection pooling and routing, a potential simplification for PostgreSQL-heavy services."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Microsoft outlines design choices for large Azure Virtual Desktop deployments",
+        "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-virtual-desktop-in-the-real-world-design-decisions-that/ba-p/4579775",
+        "tag": "news",
+        "summary": "A Microsoft Tech Community article examines an Azure Virtual Desktop migration scenario involving 3,000 employees and contractors, secure access from different devices, legacy on-premises dependencies, and cost control.",
+        "why": "If you are planning a VDI migration, use the design discussion to frame decisions about identity controls, application dependencies, and cost before settling on a deployment."
+      },
+      {
+        "title": "Microsoft discusses deterministic AI agents for Azure operations",
+        "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-deterministic-ai-agents-for-azure-infrastructure/ba-p/4570621",
+        "tag": "security",
+        "summary": "A Microsoft Tech Community article argues that infrastructure agents need tighter controls than ordinary conversational AI because they may resize VMs, change network security groups, restart workloads, or modify Kubernetes configurations.",
+        "why": "Before letting an agent execute cloud changes, decide which operations it may perform and what safeguards should constrain actions that could affect production."
+      }
+    ],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "OpenAI’s ChatGPT ad platform combines an LLM orchestrator and separate auction",
+        "url": "",
+        "tag": "news",
+        "summary": "OpenAI describes an ad system using an LLM orchestrator, semantic retrieval, and a separate auction service; ad serving can fail or slow down without blocking ChatGPT’s answers. The platform reportedly reached a $1 billion annualized revenue run rate in under 200 days.",
+        "why": "The separation of ad serving from answer generation is a useful design pattern when deciding how to isolate latency-sensitive AI product functions and their revenue systems."
+      },
+      {
+        "title": "Cohere updates its open-source transcription model and adds a nano version",
+        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "tag": "model",
+        "summary": "Cohere updated its open-source transcription model with a mode for cleaning speech for dictation and launched a nano variant; the candidate does not give model size, quantization options, or hardware requirements.",
+        "why": "Consider it for transcription workloads, but wait for the model specifications before deciding whether it fits your GPU capacity and serving-cost targets."
+      }
+    ],
+    "also": [
+      {
+        "title": "Netwrix adds a view of the sensitive data AI agents can access",
+        "url": "https://siliconangle.com/2026/12/07/netwrix-shows-security-teams-which-sensitive-data-their-ai-agents-can-reach/",
+        "summary": "Netwrix 1Secure is adding a consolidated view of AI agents across more than 30 platforms and the sensitive data those agents can reach."
+      },
+      {
+        "title": "Brazil commits about $410 million to expand domestic AI computing",
+        "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+        "summary": "Brazil announced 2.3 billion reals for two projects to expand its capacity to train and run domestic AI systems."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Datadog open-sources PG Proxy for PostgreSQL pooling and routing",
+        "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "release",
+        "summary": "Datadog has open-sourced PG Proxy, a Go-based PostgreSQL proxy that combines transaction-level connection pooling, routing, and destination management; Datadog says it runs in front of thousands of database hosts.",
+        "why": "If your AI services create many PostgreSQL connections, evaluate whether one proxy can replace separate pooling and routing components in your database architecture."
+      }
+    ],
+    "also": [
+      {
+        "title": "AWS relaunches Amplify with managed PostgreSQL and agent-driven deployments",
+        "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "The relaunched Amplify bundles web hosting, managed PostgreSQL, authentication, and a data API with per-branch databases and deployment rollbacks."
+      },
+      {
+        "title": "Podcast explores limiting agent credentials with object-capability security",
+        "url": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "The guests explain how object-capability-based permissions can limit an agent’s authority and reduce credential-leak risks from prompt injection."
+      }
+    ]
+  }
+}
