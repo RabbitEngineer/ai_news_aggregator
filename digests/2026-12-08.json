@@ -1,0 +1,109 @@
+{
+  "tldr": [
+    "Azure Static Web Apps apps still using retired Functions v3 need a migration to v4 to avoid service disruption.",
+    "Foundry hosted agents can now run on your own AKS cluster in preview, letting you retain control of agent compute while keeping Foundry’s management APIs.",
+    "Amazon’s 1.1-trillion-parameter open-weight Ergo model is not a single-GPU deployment; the available quantizations are not specified in the report."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure Static Web Apps users must move managed Functions from v3 to v4",
+        "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100",
+        "tag": "deprecation",
+        "summary": "Azure Functions runtime v3 is retired, and Static Web Apps apps using managed Functions APIs on v3 should migrate to v4. Microsoft recommends checking language-specific migration steps and supported runtime versions.",
+        "why": "Inventory Static Web Apps managed APIs now and schedule the v4 migration before retired-runtime support causes service disruption."
+      },
+      {
+        "title": "Foundry hosted agents can run on your own AKS cluster",
+        "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+        "tag": "preview",
+        "summary": "Foundry Agent Service can now deploy hosted agents onto a customer-owned AKS cluster in public preview, while Foundry retains the same APIs, azd flow, and endpoint.",
+        "why": "Evaluate this if agent workloads need to run on your own Kubernetes compute or within infrastructure controls that Foundry-managed compute cannot meet."
+      },
+      {
+        "title": "Foundry hosted agents can run OpenCode and Pi with Entra identity",
+        "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+        "tag": "new",
+        "summary": "Microsoft demonstrated running open-source coding harnesses such as OpenCode and Pi as Foundry hosted agents, calling Foundry models with each agent’s Entra identity instead of an API key. Sessions get separate sandboxes and persistent home folders.",
+        "why": "This offers a way to test coding agents with identity-based access and isolated sessions, reducing the need to distribute model API keys."
+      },
+      {
+        "title": "Azure SRE Agent can investigate hybrid and on-premises environments",
+        "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-works-for-hybrid-on-premises-environments/ba-p/4580108",
+        "tag": "news",
+        "summary": "A Microsoft Tech Community post says Azure SRE Agent can help investigate applications and infrastructure that are not entirely hosted in Azure, provided it has the necessary context and connectivity.",
+        "why": "If you operate hybrid systems, assess whether the agent can use your existing telemetry and access paths before designing separate incident-investigation tooling."
+      },
+      {
+        "title": "Azure Speech LLM expands transcription to 103 languages",
+        "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+        "tag": "model",
+        "summary": "Azure Speech LLM 11-2026 expands transcription to 103 languages across 114 locales and reports faster processing and improved recognition.",
+        "why": "Recheck language and locale coverage before building transcription pipelines around a third-party model or service."
+      }
+    ],
+    "also": [
+      {
+        "title": "App Service and Functions add post-quantum TLS key exchange",
+        "url": "https://azure.microsoft.com/updates?id=582748",
+        "summary": "App Service and Azure Functions are rolling out hybrid X25519MLKEM768 key exchange for compatible TLS 1.3 clients in public Azure."
+      },
+      {
+        "title": "Logic Apps Standard previews operational insights in a unified dashboard",
+        "url": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-operational-insights-in-the/ba-p/4577211",
+        "summary": "The preview brings health, failure investigation, and integration-dependency views into a unified dashboard for Logic Apps Standard."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Amazon releases 1.1-trillion-parameter open-weight agent model Ergo",
+        "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "model",
+        "summary": "Amazon introduced Ergo, a 1.1T-parameter mixture-of-experts model that reportedly leads US open-weight models on seven coding benchmarks and all open-weight models on four. The report does not specify available quantizations; at this size, it is not a practical single-GPU model.",
+        "why": "Treat Ergo as a multi-GPU hosting candidate, not a drop-in local model, and wait for quantization and serving details before estimating deployment cost."
+      },
+      {
+        "title": "The New York Times sues SpaceX over Grok training and outputs",
+        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "tag": "news",
+        "summary": "The New York Times alleges SpaceX used its copyrighted articles to train Grok and that the chatbot reproduces protected material; the paper has filed similar suits against other AI companies.",
+        "why": "For production systems that generate or summarize news, keep copyright and output-risk controls in the deployment review; the allegations remain unresolved."
+      },
+      {
+        "title": "Microsoft, OpenAI, Nvidia, and Notion back agent interoperability standards",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "tag": "news",
+        "summary": "The companies say they will adopt standards intended to let AI agents share skills, plugins, and instructions across platforms.",
+        "why": "Avoid locking agent designs too tightly to one ecosystem, but wait for concrete specifications and implementations before making interoperability a design assumption."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Anthropic says Claude Code’s prompt shrank by over 80% without test losses",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "tag": "performance",
+        "summary": "Anthropic reportedly removed more than 80% of Claude Code’s system prompt without a measurable decline on coding tests, prompting developers to reassess accumulated instructions and workarounds in their own harnesses.",
+        "why": "Audit agent prompts and custom rules for measurable value; unnecessary context can add cost and complexity without improving task results."
+      },
+      {
+        "title": "AWS API Gateway adds a portal to find APIs and AI endpoints",
+        "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "new",
+        "summary": "The new portal inventories APIs across API Gateway, Application Load Balancer, and CloudFront, flags MCP, A2A, and LLM endpoints, and adds WAF rule groups for API and AI security.",
+        "why": "This is worth evaluating if you need a centralized inventory of AI endpoints and a way to apply security controls across API entry points."
+      }
+    ],
+    "also": [
+      {
+        "title": "Diagrid adds durable execution for agents on Bedrock AgentCore Runtime",
+        "url": "https://siliconangle.com/2026/12/08/diagrid-brings-durable-execution-to-ai-agents-on-amazon-bedrock-agentcore-runtime/",
+        "summary": "Diagrid’s integration adds durable execution for agents built with Strands and other frameworks, targeting workflows that may pause for days, such as claims or procurement."
+      }
+    ]
+  }
+}
