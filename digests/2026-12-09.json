@@ -1,0 +1,111 @@
+{
+  "tldr": [
+    "Azure Database for PostgreSQL is previewing PostgreSQL 19 support for its AI extension stack, making an early compatibility test worthwhile before planning upgrades.",
+    "PayPal reports 3.6 million calls through an MCP gateway spanning nearly 200 servers, offering a concrete example of tool access and permissions at enterprise scale.",
+    "Google is rolling out a work-focused Gemini agent that can act across Workspace and connected services, so its permissions and approval boundaries deserve review before adoption."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure PostgreSQL previews PostgreSQL 19 support for AI extensions",
+        "url": "https://azure.microsoft.com/updates?id=582477",
+        "tag": "preview",
+        "summary": "Azure Database for PostgreSQL Flexible Server is previewing PostgreSQL 19 support for azure_ai, pg_diskann, Apache AGE, and pgvector.",
+        "why": "Test your extension compatibility in a nonproduction environment, but treat this as an early signal rather than a reason to move production databases now."
+      },
+      {
+        "title": "Azure previews self-service validation for VM images",
+        "url": "https://techcommunity.microsoft.com/t5/azure-compute-blog/public-preview-azure-artifact-validation-service-self-serve/ba-p/4573178",
+        "tag": "preview",
+        "summary": "Azure Artifact Validation Service lets image publishers and platform teams run more than 400 security and quality checks, including vulnerability, malware, secure-boot, and networking tests, before deploying VM images.",
+        "why": "Evaluate adding image validation to your build pipeline to catch security and compatibility issues before they become fleet-wide deployment problems."
+      },
+      {
+        "title": "APIM can authenticate to external Redis with managed identity",
+        "url": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-managed-identity-authentication-for-external-redis/ba-p/4580414",
+        "tag": "security",
+        "summary": "Azure API Management can use Microsoft Entra managed identity to connect to an external Azure Managed Redis cache, avoiding stored access keys.",
+        "why": "For APIM-to-Redis integrations, this enables a secretless design and removes access keys from the rotation and exposure risks you need to manage."
+      }
+    ],
+    "also": [
+      {
+        "title": "Azure DevOps Server receives December patches",
+        "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+        "summary": "Microsoft released December patches for self-hosted Azure DevOps Server and says some security fixes may require moving to a current supported release."
+      },
+      {
+        "title": "Azure SRE Agent blog explores work beyond ServiceNow incidents",
+        "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/taking-azure-sre-agent-beyond-servicenow-incidents/ba-p/4580457",
+        "summary": "The article describes using Azure SRE Agent for routine operational work such as reviewing weekly changes and their approvals, in addition to investigating and mitigating incidents."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Google rolls out a Gemini agent for work and customizable Minis",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "tag": "new",
+        "summary": "Google is globally rolling out a cloud-based Gemini agent that can work in Workspace and connected services such as Slack, alongside specialized agents called Minis for individuals or teams.",
+        "why": "If evaluating workplace agents, review which connected services they can access and where human approval is required before letting them take actions."
+      },
+      {
+        "title": "A 96-MW data center plans to reduce compute when the grid is strained",
+        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+        "tag": "news",
+        "summary": "A data center under construction for planned operation in early 2027 will respond to grid stress by slowing, pausing, or delaying workloads rather than switching to on-site backup power.",
+        "why": "For workloads you control, identify which jobs can tolerate delays or pauses; flexible compute may help manage power constraints where capacity is tight."
+      }
+    ],
+    "also": [
+      {
+        "title": "Anthropic restricts Claude use for cryptography-breaking research",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "summary": "Anthropic says it is changing Claude's usage policy to block users from researching new or improved ways to break cryptography."
+      },
+      {
+        "title": "OpenAI and Mazda explore agents for automotive design",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "summary": "Mazda and OpenAI are exploring agents and simulations to test crash components, improve aerodynamics, and inform future automotive-design research."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "PayPal says its MCP gateway has handled 3.6 million tool calls",
+        "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "news",
+        "summary": "PayPal reports that its MCP gateway connects nearly 200 servers and 3,318 tools, has handled 3.6 million calls, and centralizes identity, authorization, and tool discovery while preserving caller permissions.",
+        "why": "Use this as a concrete reference when designing agent access to many internal tools: centralize authorization and limit which tool definitions each model sees."
+      },
+      {
+        "title": "Gemini Decisions API answers many questions about one multimodal input",
+        "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "new",
+        "summary": "Google's Gemini Decisions API can answer up to 1,000 yes/no, choice, or scoring questions about a shared multimodal input, with reported median latency of 150–250 ms and a price of $0.10 per million input tokens; early tests warn that choice questions can misroute off-topic inputs.",
+        "why": "Benchmark it against repeated model calls for high-volume classification, but include an explicit out-of-scope option or scope check to reduce confident misrouting."
+      },
+      {
+        "title": "A smaller agent harness reportedly cut inference costs in half",
+        "url": "https://thenewstack.io/bash-only-agent-harness/",
+        "tag": "performance",
+        "summary": "A Google DeepMind engineer reports cutting inference costs in half after removing 90% of a coding agent's harness, including reducing its 16 tools and 12,400-token system instructions.",
+        "why": "Before scaling an agent, measure whether each tool and instruction improves results; unnecessary context can add recurring inference cost."
+      }
+    ],
+    "also": [
+      {
+        "title": "Hugging Face adds OCI container registries alongside model repositories",
+        "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Hugging Face Container Repos adds an OCI image registry at cr.hf.co beside model repositories and uses Xet to deduplicate image layers at the chunk level."
+      },
+      {
+        "title": "Uber tests whether agent skills help by comparing blinded runs",
+        "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Uber describes testing agent skills by comparing isolated runs with and without a skill, using a blinded judge and removing parts of the skill to see which instructions still help."
+      }
+    ]
+  }
+}
