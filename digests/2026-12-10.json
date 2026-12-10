@@ -1,0 +1,41 @@
+{
+  "tldr": [
+    "Google introduced two Gemini transcription models, including custom vocabularies of up to 1,000 terms.",
+    "Anthropic says agent harnesses built for older Claude models may add unnecessary cost and complexity with newer models.",
+    "Cloudflare added a website search endpoint that lets AI agents retrieve content without crawling pages one by one."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Google launches two Gemini transcription models with custom vocabulary",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "tag": "model",
+        "summary": "Google introduced Gemini Transcribe Live 1 and Gemini Transcribe 1 for audio transcription, saying they improve accuracy and support up to 1,000 custom terms.",
+        "why": "If you build transcription into an application, test whether the custom vocabulary improves accuracy enough to change your model or hosting choice."
+      },
+      {
+        "title": "OpenAI adds interventions for ChatGPT conversations signaling violence risk",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "tag": "security",
+        "summary": "OpenAI says ChatGPT may warn users, end conversations, or pause account access when conversations show persistent interest in violence; in testing, protected accounts sent 43% fewer messages it classified as potentially indicating harm to others.",
+        "why": "For user-facing AI systems, this is a reminder to design escalation and intervention paths alongside content detection, rather than relying on model responses alone."
+      },
+      {
+        "title": "Construction pauses at data center being built for Anthropic",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "tag": "news",
+        "summary": "Nscale says it has halted construction on a data center intended for Anthropic, with the report linking the pause to Nvidia's spending restraint.",
+        "why": "Treat announced AI capacity as uncertain until it is operational, and keep alternative providers or regions in your capacity plan."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [],
+    "also": []
+  }
+}
