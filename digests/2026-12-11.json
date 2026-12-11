@@ -1,0 +1,81 @@
+{
+  "tldr": [
+    "OpenAI introduced GPT-6.3 Astra with native audio and video understanding; evaluate it for multimodal workloads, but the provided announcement gives no pricing or Azure availability details.",
+    "Azure DevOps global PATs stop working on January 27, 2027, so teams using them need a replacement plan.",
+    "Cloudflare open-sourced its Infire inference engine, but says it is already a generation behind for newer models."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure DevOps global PATs retire on January 27, 2027",
+        "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+        "tag": "deprecation",
+        "summary": "Global personal access tokens (PATs) will stop working on January 27, 2027. Administrators can now use an organization policy to block PAT creation except for an allowlist.",
+        "why": "Inventory and replace global PATs before the deadline, and decide whether to restrict new PAT creation through the allowlist policy."
+      },
+      {
+        "title": "Azure unifies Document Intelligence and Content Understanding",
+        "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+        "tag": "new",
+        "summary": "Microsoft announced a unified Document Intelligence and Content Understanding product experience and a new CLI. It is positioned for extracting data at scale with schema adherence, source traceability, and confidence scores.",
+        "why": "If your AI services ingest documents, assess whether the unified experience can simplify extraction and make it easier to verify where an agent's answers came from."
+      }
+    ],
+    "also": [
+      {
+        "title": "Azure SRE Agent is now available in Microsoft Teams",
+        "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
+        "summary": "Azure SRE Agent can now join Teams as an agent user, with a one-time administrator setup described as taking about ten minutes."
+      },
+      {
+        "title": "Community guidance: design Azure platforms for changing region needs",
+        "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+        "summary": "A community-authored Azure Architecture post argues for adaptable regional placement rather than a fixed primary-and-disaster-recovery pair as demand, data boundaries, latency, and service availability change."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "OpenAI launches GPT-6.3 Astra with native audio and video",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "tag": "model",
+        "summary": "OpenAI introduced GPT-6.3 Astra as its new flagship model for demanding work, saying it can process audio and video natively rather than first converting them into images and transcripts.",
+        "why": "For multimodal workloads, compare direct audio-and-video processing with a pipeline built from separate transcription and image steps; the announcement does not specify Azure availability or pricing."
+      },
+      {
+        "title": "Karman raises $320M for a data-center cooling system",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "tag": "news",
+        "summary": "Cooling startup Karman Industries raised $320 million; it claims its heat-pump unit can move 10 megawatts of heat, replace five conventional chillers, and use 10% less power.",
+        "why": "Treat the efficiency figures as vendor claims, but keep emerging cooling designs in view when planning power and thermal headroom for AI infrastructure."
+      },
+      {
+        "title": "Mozilla says GPT-6 Cyber found 146 Firefox bugs in three weeks",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "tag": "performance",
+        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber, with browser engineers assessing the findings and reviewing fixes before release.",
+        "why": "Consider model-assisted bug discovery as a way to expand security testing, while keeping engineers responsible for validating findings and fixes."
+      }
+    ],
+    "also": [
+      {
+        "title": "AI spending is pushing FinOps beyond cloud-provider bills",
+        "url": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
+        "summary": "The report says cloud invoices miss parts of enterprise AI spend across model providers, gateways, and autonomous agents, prompting demand for broader tracking and automated guardrails."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Cloudflare open-sources its Infire inference engine",
+        "url": "https://thenewstack.io/cloudflare-infire-inference-engine/",
+        "tag": "release",
+        "summary": "Cloudflare has open-sourced its in-house inference engine, Infire, but says it is a generation behind and will not use it for newer models.",
+        "why": "Evaluate Infire as an additional serving-runtime option only if its supported models fit your workload; its stated lag makes it a poor default for hosting the latest models."
+      }
+    ],
+    "also": []
+  }
+}
