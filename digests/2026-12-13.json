@@ -1,0 +1,36 @@
+{
+  "tldr": [
+    "DuckDB Scales previews distributed queries across multiple nodes, but it is currently available only through Amazon Athena."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [],
+    "also": [
+      {
+        "title": "Anthropic survey of 490,074 Claude users finds safety is their biggest request",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "summary": "Anthropic surveyed 490,074 Claude and Claude Code users about AI’s effects on their lives and what they want from the company; safety was their biggest request."
+      },
+      {
+        "title": "AI agent-assisted research exposed HDCP keys tied to 303 monitor models",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+        "summary": "A report says an AI agent helped uncover monitor firmware keys that compromise HDCP 2.x protection across as many as 303 monitor models."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "DuckDB Scales previews distributed queries across multiple nodes",
+        "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "preview",
+        "summary": "DuckLabs introduced DuckDB Scales, an extension that runs a single analytical query across multiple nodes while retaining DuckDB’s SQL dialect. It is in preview through Amazon Athena, with an open-source release planned for the first half of 2027.",
+        "why": "Consider it for analytics workloads that have outgrown a single DuckDB node, but treat it as an Athena-dependent preview until the planned open-source release."
+      }
+    ],
+    "also": []
+  }
+}
