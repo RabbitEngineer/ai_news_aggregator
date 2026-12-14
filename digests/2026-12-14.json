@@ -1,0 +1,67 @@
+{
+  "tldr": [
+    "Azure Database for PostgreSQL now supports Premium SSD v2 storage autogrow, reducing the need for manual capacity changes.",
+    "OpenAI launched Skydive, which lets ChatGPT operate a Mac from typed or spoken instructions—an agent capability that makes permission boundaries more important.",
+    "A report claims DeepSeek’s cheapest model beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark, but the supplied coverage gives no scores to assess the margin."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "PostgreSQL on Azure adds Premium SSD v2 storage autogrow",
+        "url": "https://azure.microsoft.com/updates?id=580100",
+        "tag": "ga",
+        "summary": "Azure Database for PostgreSQL now supports automatic storage growth on Premium SSD v2, so capacity can expand without manual resizing or workload interruption.",
+        "why": "This can reduce capacity-management work and resize-related risk; check the feature’s limits and supported configurations before relying on it in production."
+      }
+    ],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "OpenAI launches Skydive for real-time Mac control in ChatGPT",
+        "url": "https://openai.com/index/meet-skydive",
+        "tag": "new",
+        "summary": "Skydive lets ChatGPT see and operate a Mac in real time, following typed or spoken instructions while the user can guide it.",
+        "why": "As agents move from generating answers to acting in desktop applications, decide which user data and actions they may access and what approval controls are needed."
+      },
+      {
+        "title": "DeepSeek’s cheapest model reportedly tops a coding benchmark",
+        "url": "https://thenewstack.io/deepseek-flash-parallel-calls/",
+        "tag": "performance",
+        "summary": "The New Stack reports that DeepSeek’s least expensive model beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark; the supplied coverage gives no scores or benchmark details.",
+        "why": "Treat this as a reason to test DeepSeek on your own coding-agent workload, not as proof to switch providers, and compare total cost at your required quality."
+      }
+    ],
+    "also": [
+      {
+        "title": "Google starts rolling out its Gemini Agent",
+        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "summary": "Google’s new Gemini Agent is rolling out in the Gemini app and keeps work in one continuous chat across mobile, web, macOS, and Windows."
+      },
+      {
+        "title": "Bloom report says agents run over half of shell commands on covered endpoints",
+        "url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+        "summary": "Bloom Security says its 2026 data from endpoints it protects shows AI agents account for more than half of shell commands run there."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Microsoft open-sources a Bash-only agent harness",
+        "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+        "tag": "release",
+        "summary": "Microsoft has open-sourced a Bash-only agent harness; The New Stack says it outscored Claude Code and Codex, but the supplied excerpt gives no benchmark details.",
+        "why": "If you are evaluating coding-agent runtimes, compare this minimal approach with your current harness on your own tasks before treating the reported result as evidence of a general advantage."
+      }
+    ],
+    "also": [
+      {
+        "title": "AWS open-sources a framework for managing agent token costs",
+        "url": "",
+        "summary": "AWS released the Agent Tokenomics Framework, a reference implementation for controlling token costs in multi-agent applications on Amazon Bedrock AgentCore."
+      }
+    ]
+  }
+}
