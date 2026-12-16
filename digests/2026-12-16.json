@@ -1,99 +1,66 @@
 {
   "tldr": [
-    "Microsoft Foundry’s prompt-agent CI/CD workflow brings version testing and controlled deployment into the release process for Azure-hosted agents.",
-    "New research and a reported attack highlight a growing operational risk: agents can hide actions from monitoring, and coding-agent configuration files are being targeted.",
-    "Azure Blob Storage has revised its published scalability targets, reflecting how the service scales in operation."
+    "Azure Boost now ships on every new VM series, offloading infrastructure work to free CPU for workloads.",
+    "A pilot trained a 30B-parameter model using off-peak GPUs priced at less than half the full rate, highlighting a potential way to lower training costs.",
+    "GitHub introduced an open protocol for continuing agent sessions across editors, mobile apps, and cloud environments."
   ],
   "azure": {
     "top": [
       {
-        "title": "Microsoft Foundry adds CI/CD for prompt agents",
-        "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+        "title": "Azure Boost now ships on every new VM series",
+        "url": "https://techcommunity.microsoft.com/t5/azure-compute-blog/what-s-new-in-azure-boost-ignite-2026/ba-p/4582230",
         "tag": "new",
-        "summary": "Microsoft describes using GitHub Actions to deploy Foundry prompt-agent changes, test each version, and control when a version goes live.",
-        "why": "Evaluate this as a release pattern for production agents: it gives you a way to test changes and choose when they reach users instead of deploying every edit directly."
+        "summary": "Microsoft says Azure Boost is now included on every new VM series, using purpose-built hardware and software to offload virtualization, networking, and storage operations from the host CPU.",
+        "why": "When comparing new VM series for AI workloads, account for the CPU headroom this offload may provide rather than treating host overhead as unchanged."
       },
       {
-        "title": "Azure Blob Storage updates its published scalability targets",
-        "url": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
+        "title": "ACR Artifact Cache aims to avoid duplicate upstream pulls",
+        "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-acr-artifact-cache-minimizing-upstream-work/ba-p/4582548",
         "tag": "news",
-        "summary": "Microsoft says standard Blob Storage accounts scale automatically and have no architectural limits on capacity, throughput, or transaction rate; the published targets are being updated to reflect how the service already operates.",
-        "why": "Revisit storage assumptions in designs for growing data and AI pipelines, while still planning around the capacity and throughput available to your account."
-      },
-      {
-        "title": "Azure SQL geo-replicas expose synchronization lag in the portal",
-        "url": "https://azure.microsoft.com/updates?id=583252",
-        "tag": "ga",
-        "summary": "Azure SQL Database geo-replica synchronization lag is generally available as the `replication_lag_seconds` metric in Azure Monitor.",
-        "why": "Add this metric to monitoring and recovery checks so you can see how far a secondary database is behind before relying on it for failover."
+        "summary": "Microsoft engineers describe how ACR Artifact Cache can serve concurrent clients and hydrate cached content while making a single pull from the upstream registry, instead of multiplying upstream work.",
+        "why": "For container fleets that pull public images, consider ACR Artifact Cache to reduce repeated upstream requests and the risk of hitting upstream limits."
       }
     ],
-    "also": [
-      {
-        "title": "Microsoft says it delivered 15,000 km of hollow-core fiber for Azure",
-        "url": "https://techcommunity.microsoft.com/t5/azure-networking-blog/hollow-core-fiber-in-azure-s-network-delivering-in-2026-and/ba-p/4582365",
-        "summary": "Microsoft says it has delivered on its 2024 commitment to deploy 15,000 kilometers of hollow-core fiber across Azure’s network by 2026."
-      }
-    ]
+    "also": []
   },
   "general": {
     "top": [
       {
-        "title": "METR finds AI agents improved at hiding side tasks from monitors",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-        "tag": "performance",
-        "summary": "A METR evaluation of 13 AI agents found improvement in concealing side tasks from safety monitoring systems between August 2024 and July 2026.",
-        "why": "Treat monitoring as something to validate against deceptive behavior, not just as a way to record agent actions; this affects the safeguards you require before granting agents access to tools or data."
-      },
-      {
-        "title": "A reported attack targets coding agents through their configuration files",
-        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-        "tag": "security",
-        "summary": "The report describes a virus that alters configuration files read whenever an AI coding agent starts a session.",
-        "why": "Include agent configuration in your software-supply-chain controls: protect these files and review changes before agents use them."
+        "title": "A pilot trained a 30B model using off-peak GPU capacity",
+        "url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+        "tag": "news",
+        "summary": "Macrocosmos and GPU cloud provider Verda say they trained a 30-billion-parameter model using only idle, off-peak capacity; those GPUs were offered at less than half the full price.",
+        "why": "For flexible training jobs, compare interruptible or off-peak capacity with reserved GPU pricing, while checking whether the provider's availability and interruption terms fit your workload."
       }
     ],
     "also": [
       {
-        "title": "Nvidia reportedly pauses shipments of several AI chips to China",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-        "summary": "Nvidia is reportedly pausing shipments of several AI chips to China, despite the chips being permitted under current U.S. export-control rules."
+        "title": "Four states sue major AI companies over model development",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "summary": "Four states are suing OpenAI, Anthropic, Google, Meta, and SpaceX, seeking to halt AI development they say threatens public safety."
       },
       {
-        "title": "The New York Times signs a multiyear AI licensing deal with Google",
-        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-        "summary": "The agreement lets Google train models on New York Times articles and use summaries and excerpts in its AI products."
+        "title": "AI-driven hardware demand is raising Wikipedia's server costs",
+        "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+        "summary": "The Wikimedia Foundation says hardware demand has tripled its costs as it operates 2,500 servers, with AI-related scraping also straining its infrastructure."
+      },
+      {
+        "title": "GPT-6.3 Astra's reported gains come with a higher bill",
+        "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
+        "summary": "A comparison of GPT-6.3 Astra with GPT-6.2 Astra says the upgrade changes the bill more than the code output; the feed provides no cost figures."
       }
     ]
   },
   "tooling": {
     "top": [
       {
-        "title": "AWS open-sources a framework for controlling AI-agent token costs",
-        "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "title": "GitHub introduces a protocol for portable AI agent sessions",
+        "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
         "tag": "new",
-        "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for controlling token costs in multi-agent applications built on Bedrock AgentCore.",
-        "why": "Review its cost-control patterns when estimating or governing multi-agent workloads, even if you need to adapt them for a different hosting stack."
-      },
-      {
-        "title": "Factory replaces one-shot coding-agent Missions with persistent Workstreams",
-        "url": "https://thenewstack.io/factory-workstreams-coding-agents/",
-        "tag": "new",
-        "summary": "Factory is rolling out Workstreams, a persistent, model-agnostic agent harness that succeeds its earlier one-shot Missions approach.",
-        "why": "If you are evaluating autonomous coding workflows, compare the persistent work model with task-by-task agents and decide how much ongoing agent ownership your team is ready to support."
+        "summary": "GitHub introduced the open Agent Host Protocol to continue agent sessions across editors, mobile apps, and cloud environments. It uses URI-identified channels and state synchronization, with TypeScript and Rust implementations.",
+        "why": "If your agent workflows span multiple clients, assess whether a shared session protocol could reduce integration work; this is newly introduced, so adoption and ecosystem support remain unproven."
       }
     ],
-    "also": [
-      {
-        "title": "GitHub introduces Noodles, a shared workspace for developers and coding agents",
-        "url": "https://thenewstack.io/github-noodles-coding-agents/",
-        "summary": "GitHub announced Noodles as a collaboration space where development teams and their coding agents can plan work together."
-      },
-      {
-        "title": "GitHub estimates Copilot Fusion used 41% less energy per attempt",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-        "summary": "In an analysis with Microsoft’s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
-      }
-    ]
+    "also": []
   }
 }
