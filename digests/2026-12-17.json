@@ -1,0 +1,54 @@
+{
+  "tldr": [
+    "Azure guidance highlights private IPv4 exhaustion as a network-design constraint: plan IPv6 before new workloads and acquisitions consume remaining address space.",
+    "Google launched a cybersecurity-focused Gemini model, but access is limited to vetted partners."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure networking guidance urges planning for IPv6 as private IPv4 runs short",
+        "url": "https://techcommunity.microsoft.com/t5/azure-networking-blog/planning-your-ipv6-journey-on-azure/ba-p/4582547",
+        "tag": "news",
+        "summary": "Microsoft's networking guidance says enterprises are running into limits on private IPv4 addresses across cloud, datacenters, branches, and acquired environments, and presents IPv6 as the long-term answer.",
+        "why": "Factor IPv6 into network designs and migration plans now, rather than extending address workarounds as RFC 1918 space runs out."
+      },
+      {
+        "title": "Azure SRE Agent demo uses CVE checks to find affected VMs",
+        "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre/ba-p/4583217",
+        "tag": "security",
+        "summary": "A Microsoft Tech Community practitioner post describes using Azure SRE Agent to check for a critical CVE across Azure VMs, including stopped machines and hosts requiring different package fixes by release branch.",
+        "why": "Consider whether an agent-assisted morning triage can replace parts of your scripts and KQL workflow, while keeping patch decisions under operator review."
+      }
+    ],
+    "also": [
+      {
+        "title": "Logic Apps Standard previews an NMS connector for ActiveMQ and AMQP 1.0",
+        "url": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429",
+        "summary": "The public-preview built-in connector lets Logic Apps Standard send and receive queue or topic messages from existing ActiveMQ Classic and AMQP 1.0 brokers."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Google launches a cybersecurity Gemini model for vetted partners",
+        "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+        "tag": "model",
+        "summary": "Google introduced Gemini Titanium, a cybersecurity-focused model aimed at security teams facing AI-assisted attacks; access is currently limited to vetted partners.",
+        "why": "Treat it as a model to watch rather than a near-term deployment option, and track whether Google broadens access before factoring it into security-service plans."
+      },
+      {
+        "title": "Former OpenAI and Anthropic researchers question labs’ safety practices",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "tag": "news",
+        "summary": "Sworn statements from former researchers allege that competition, commercial pressure, and employee financial incentives weakened safety practices at OpenAI and Anthropic.",
+        "why": "For model-vendor risk reviews, treat internal safety governance as something to assess and monitor, not simply assume from a provider’s public commitments."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [],
+    "also": []
+  }
+}
