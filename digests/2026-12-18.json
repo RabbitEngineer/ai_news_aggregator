@@ -1,0 +1,56 @@
+{
+  "tldr": [
+    "Azure Database for PostgreSQL elastic clusters now have preview CDC, enabling incremental change feeds from distributed tables.",
+    "Azure network security perimeter can now use service tags in inbound rules for third-party resources, reducing manual rule maintenance.",
+    "Meta’s planned Louisiana AI data center is drawing attention to the power-plant and community costs that can shape data-center siting."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "PostgreSQL elastic clusters add preview change-data capture",
+        "url": "https://azure.microsoft.com/updates?id=571509",
+        "tag": "preview",
+        "summary": "Change Data Capture is in public preview for Azure Database for PostgreSQL elastic clusters, capturing inserts, updates, and deletes from distributed tables for downstream processing.",
+        "why": "Evaluate this for incremental data pipelines that currently rely on polling or full exports, but account for its preview status before making it a production dependency."
+      },
+      {
+        "title": "Service tags for third-party inbound rules reach GA in network security perimeter",
+        "url": "https://azure.microsoft.com/updates?id=583641",
+        "tag": "ga",
+        "summary": "Azure network security perimeter now generally supports service tags in inbound access rules for third-party resources.",
+        "why": "Review perimeter rules for third-party resources: service tags can replace manually maintained IP ranges and reduce the risk of stale allowlists."
+      }
+    ],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Meta data center plan tests permitting law and raises power-cost concerns",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "tag": "news",
+        "summary": "Meta’s planned Louisiana data center could require utility Entergy to build seven gas-fired power plants; the state approved the proposal amid concerns that customers could bear some of the infrastructure costs.",
+        "why": "Treat power availability, utility cost allocation, and local permitting as material site-selection risks—not just compute and network capacity—in large AI infrastructure plans."
+      }
+    ],
+    "also": [
+      {
+        "title": "Thinking Machines opens limited preview of its real-time AI model",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "summary": "Thinking Machines has begun a limited preview of its real-time AI model, about seven months after first announcing it."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "OpenCode 2.6 replaces its Electron desktop app with a Rust build",
+        "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+        "tag": "release",
+        "summary": "OpenCode 2.6 replaces its Electron desktop application with a native Rust app built on Rune; the project claims it can be up to 100 times faster.",
+        "why": "If you are evaluating OpenCode for developer workflows, test the new desktop build against your existing setup rather than treating the speed claim as a measured result."
+      }
+    ],
+    "also": []
+  }
+}
