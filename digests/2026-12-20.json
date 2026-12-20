@@ -1,0 +1,48 @@
+{
+  "tldr": [
+    "California is requiring Big Tech to label media to expose deepfakes, adding a compliance consideration for services that generate or distribute media.",
+    "An agent can give wrong answers while uptime and other standard dashboards stay green, so operational monitoring needs to measure answer quality too.",
+    "OpenAI says its pull-request count rose from one million to two million in about six months, after taking roughly six years to reach the first million."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "California law requires Big Tech to label media to reveal deepfakes",
+        "url": "https://spectrum.ieee.org/california-deepfake-law",
+        "tag": "news",
+        "summary": "California is compelling Big Tech companies to label media to help reveal deepfakes. The article describes growing harms from impersonation scams and fabricated media, including an estimate of $1.73 billion in deepfake video impersonation losses in 2025.",
+        "why": "If your service generates or distributes media, check whether the law applies to it and account for labeling and compliance in the product design."
+      },
+      {
+        "title": "OpenAI says its pull requests doubled in about six months",
+        "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "news",
+        "summary": "At QCon AI New York, OpenAI described a shift in its software-engineering bottleneck from writing code to requirements, review, source control, and testing. It took about six years to reach one million pull requests, then about six months to reach two million.",
+        "why": "When planning AI-assisted engineering, invest in review, testing, and delivery capacity as well as code generation; those processes can become the constraint."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Agent dashboards can look healthy even when answers are wrong",
+        "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+        "tag": "news",
+        "summary": "The article describes a gap in agent monitoring: an agent can return a wrong answer while traditional dashboards still show that it is working.",
+        "why": "When designing production monitoring, track whether agent outputs are correct and useful, not only whether requests succeed and meet latency targets."
+      }
+    ],
+    "also": [
+      {
+        "title": "Anthropic releases Rattle, a language with verification built into builds",
+        "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+        "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process; the report flags a catch but does not specify it in the excerpt."
+      }
+    ]
+  }
+}
