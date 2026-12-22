@@ -1,0 +1,81 @@
+{
+  "tldr": [
+    "GPT-Ada has entered private preview in Microsoft Foundry, but access is limited to selected customers.",
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; evaluate them against your current workloads before switching.",
+    "OpenRouter is using canary credentials to detect prompt leaks across 1,436 inference endpoints, reinforcing the need to assess provider data handling."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "GPT-Ada enters private preview in Microsoft Foundry",
+        "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+        "tag": "model",
+        "summary": "OpenAI's GPT-Ada is available in Microsoft Foundry in private preview for a select group of customers. The announcement provides no broader availability date or model specifications.",
+        "why": "Check whether your organization can access the preview, but keep production plans on currently available models until access and capabilities are confirmed."
+      }
+    ],
+    "also": [
+      {
+        "title": "Python mssql driver adds GA support for SQL Server vectors",
+        "url": "https://azure.microsoft.com/updates?id=583697",
+        "summary": "mssql-python 1.20.0 adds native SQL Server vector support, including float32 and float16, bulk copy, and Arrow."
+      },
+      {
+        "title": "Node.js tedious driver adds GA support for SQL Server vectors",
+        "url": "https://azure.microsoft.com/updates?id=583702",
+        "summary": "The tedious Node.js driver can now send vector parameters and read vector columns natively."
+      }
+    ]
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "tag": "model",
+        "summary": "Anthropic introduced new Opus and Sonnet models, highlighting improved 3D capabilities; pricing remains unchanged for both.",
+        "why": "Benchmark the new versions on your workloads before changing model routing; unchanged prices mean the decision can focus on capability and latency."
+      },
+      {
+        "title": "OpenAI launches GPT-6.2 Cyber for defensive security work",
+        "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+        "tag": "model",
+        "summary": "OpenAI says GPT-6.2 Cyber can help security teams identify software weaknesses and develop and test patches, including when working with binaries rather than source code.",
+        "why": "Evaluate it as an assistive security tool, but keep patch approval and deployment under human control."
+      },
+      {
+        "title": "Congress sends three chip-export bills to the president",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "tag": "news",
+        "summary": "Congress sent three bills tightening AI-chip export controls to the president after a 331–0 House vote.",
+        "why": "Track the bills’ final status and scope when planning GPU procurement, especially for supply chains that depend on internationally sourced accelerators."
+      }
+    ],
+    "also": [
+      {
+        "title": "Micro1 agrees to acquire AI agent company OpenHands for over $100M",
+        "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+        "summary": "AI data provider micro1 agreed to buy OpenHands, an AI agent startup, for more than $100 million."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "OpenRouter plants canaries to detect prompt leaks at inference providers",
+        "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+        "tag": "security",
+        "summary": "After reports of inference providers exposing user prompts, OpenRouter says it is sending trackable test credentials and links to all 1,436 endpoints it lists to detect leaks.",
+        "why": "Treat provider prompt retention and exposure as deployment risks: verify data-handling terms and test providers before routing sensitive workloads."
+      },
+      {
+        "title": "Researchers find hidden prompt injections in a repackaged Qwen4 model",
+        "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+        "tag": "security",
+        "summary": "JFrog researchers found hidden prompt-injection content in a repackaged Qwen4 model hosted on Hugging Face, raising a supply-chain concern for coding-agent setups.",
+        "why": "Verify model provenance and review artifacts before allowing agents to use third-party model packages."
+      }
+    ],
+    "also": []
+  }
+}
