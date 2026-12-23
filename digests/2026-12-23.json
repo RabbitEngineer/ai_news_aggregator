@@ -1,0 +1,56 @@
+{
+  "tldr": [
+    "Azure’s application-onboarding bottleneck is a case for automating repeatable landing-zone setup instead of routing each app through tickets.",
+    "OpenAI is requiring safety cases for frontier research, while incident responders report AI-driven attack demand exceeding capacity.",
+    "Google’s agent oversight system reportedly cut successful attacks by 75% in adversarial testing, highlighting the value of security checks beyond the agent itself."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Automate repeatable Azure application onboarding to reduce ticket queues",
+        "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160",
+        "tag": "news",
+        "summary": "A Microsoft Azure Infrastructure Blog post describes how onboarding each application can create a ticket queue for subscriptions, network peering, Key Vault, state storage, build agents, permissions, repositories, and pipelines. It presents this repetitive setup as a bottleneck even when an enterprise’s core Azure platform is already established.",
+        "why": "Consider a standard, automated application landing path so teams can provision approved infrastructure consistently without making platform staff a ticket-processing bottleneck."
+      }
+    ],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "OpenAI makes safety cases mandatory for frontier AI research",
+        "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+        "tag": "news",
+        "summary": "OpenAI is requiring safety cases for all frontier AI research projects, formalizing the need to explain how risks are assessed and controlled.",
+        "why": "Track this as a sign that structured safety evidence may become a stronger expectation when evaluating frontier-model providers and their governance."
+      },
+      {
+        "title": "AI-driven attacks are straining incident-response capacity",
+        "url": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/",
+        "tag": "security",
+        "summary": "A Bloomberg report says incident-response firms are turning away clients as AI-powered cyberattacks increase demand; Palo Alto Networks’ response unit reportedly receives more than 50 calls a day.",
+        "why": "Review your incident-response arrangements and escalation paths rather than assuming outside responders will be immediately available during a surge."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Google’s agent security monitor cut successful attacks by 75% in tests",
+        "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+        "tag": "security",
+        "summary": "Google monitored 30 million AI coding-agent actions, and its security oversight agent reduced successful attacks by 75% compared with an AI-only monitor in adversarial testing.",
+        "why": "When designing agent controls, evaluate an independent oversight layer against adversarial scenarios instead of relying only on the agent’s own checks."
+      }
+    ],
+    "also": [
+      {
+        "title": "AWS adds automatic harness optimization to Strands Evals",
+        "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "AWS added an optimizer for Strands Evals that tunes agent harness settings and prompts against an objective, reporting improved pass rates and lower token usage on τ²-bench telecom and other benchmarks."
+      }
+    ]
+  }
+}
