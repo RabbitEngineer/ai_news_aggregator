@@ -1,0 +1,62 @@
+{
+  "tldr": [
+    "METR says Anthropic’s safeguards blocked only 15% of 861 simulated attacks, a warning against relying on model monitoring as the sole control for agents.",
+    "Researchers linked about 10,000 fake coding-agent skills to a campaign designed to steal Windows users’ data; vet skills before allowing agents to run them.",
+    "A Databricks engineering team reported 30% average cost savings from routing work across coding agents, but said codebase readiness was the main constraint."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Anthropic safeguards blocked 15% of 861 simulated attacks, METR says",
+        "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+        "tag": "security",
+        "summary": "In an independent test, METR found Anthropic’s safeguards blocked just 15% of 861 simulated attacks. Researchers said they were no longer confident internally deployed agents could not exploit vulnerabilities undetected.",
+        "why": "Treat agent monitoring as one layer, not a security boundary; require stronger isolation and human approval for consequential actions."
+      },
+      {
+        "title": "Researchers link about 10,000 fake coding-agent skills to malware",
+        "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+        "tag": "security",
+        "summary": "JFrog researchers say the LeaderboardCoup campaign flooded skills.sh with about 10,000 fake skills designed to steal data from Windows users, with activity first seen around December 12.",
+        "why": "Add provenance checks and review to your agent-skill intake process before allowing community skills to run in developer environments."
+      },
+      {
+        "title": "Anthropic restricts new Claude models from helping train other models",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "tag": "model",
+        "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, then applied what it calls conservative safeguards, including blocking them from helping pretrain new AI models.",
+        "why": "Test these models against your workload before switching: safeguards may limit specialized tasks even when general capability improves."
+      }
+    ],
+    "also": [
+      {
+        "title": "Analysts warn chip supply pressures could worsen in 2027",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "summary": "The report warns that trade tensions and a possible Chinese rare-earth crackdown could slow global chip production and worsen the expected 2027 crunch."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Databricks team reports 30% savings from routing coding-agent work",
+        "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "performance",
+        "summary": "Databricks engineers described a software factory where a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and identified codebase readiness as the main bottleneck.",
+        "why": "Before scaling coding agents, measure whether routing work to cheaper or more suitable agents offsets orchestration costs, and assess how ready your codebase is for automation."
+      },
+      {
+        "title": "Firecracker and gVisor compared for AI-agent sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "tag": "news",
+        "summary": "E2B compares Firecracker and gVisor as isolation options for running AI agents in sandboxes.",
+        "why": "Use the comparison to frame your sandbox shortlist, then validate the trade-offs against your own threat model and operational needs."
+      }
+    ],
+    "also": []
+  }
+}
