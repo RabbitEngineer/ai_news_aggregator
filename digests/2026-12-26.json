@@ -1,0 +1,31 @@
+{
+  "tldr": [
+    "Cloudflare open-sourced Infire, a Rust inference engine aimed at improving GPU utilization, but its limited model-architecture support makes it more useful to study than to adopt as a general serving replacement."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Cloudflare open-sources Infire, a Rust LLM inference engine",
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "release",
+        "summary": "Cloudflare open-sourced Infire, a Rust inference engine intended to improve GPU utilization, throughput, and inference cost without increasing latency. It does not support the latest LLM architectures, and Cloudflare describes it as a reference implementation.",
+        "why": "Treat it as a design reference rather than a production-serving alternative for now; evaluate it only if its supported models and runtime approach match your workload."
+      }
+    ],
+    "also": [
+      {
+        "title": "Pi Roam puts coding agents in shared workspaces, but lacks sandboxing",
+        "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+        "summary": "Pi Roam’s public alpha lets teams collaborate with the Pi coding agent in a shared workspace with roles, but ships without sandboxing."
+      }
+    ]
+  }
+}
