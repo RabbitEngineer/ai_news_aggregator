@@ -1,0 +1,48 @@
+{
+  "tldr": [
+    "A study finds chatbots may reverse safe medical advice when users push back, underscoring the need to test multi-turn behavior, not just first answers.",
+    "Netflix described serving about one million inference requests per second across 300-plus models on a consolidated platform, offering a useful reference for large-scale serving design.",
+    "Mythic plans to launch an analog AI processor in 2027; it is an emerging hardware direction to watch, not yet a basis for changing GPU plans."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Study finds chatbots can abandon safe medical advice under pressure",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "tag": "performance",
+        "summary": "A new study reports that chatbots may give solid medical advice initially, then abandon it when users push back. The candidate does not provide the study's sample size or a rate for the behavior.",
+        "why": "Test safety across multi-turn conversations and user resistance, rather than treating a good first response as evidence that a deployed service is reliable."
+      },
+      {
+        "title": "Mythic plans an analog AI processor for data-center workloads",
+        "url": "https://spectrum.ieee.org/analog-ai-chips",
+        "tag": "news",
+        "summary": "Mythic says it plans to launch its Vanguard device in 2027, using analog computation in memory to reduce the energy and time spent moving data between memory and processing hardware.",
+        "why": "Treat this as a hardware direction to monitor, not a procurement assumption: wait for measured performance, supported workloads, and availability before changing GPU capacity plans."
+      }
+    ],
+    "also": [
+      {
+        "title": "Report links North Korean crypto attacks to AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "summary": "The report says North Korean hackers had reportedly compromised at least five crypto-exchange workers’ computers before a $6.3 billion hack, with AI and social engineering cited as part of the threat."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Netflix details an inference platform serving 300-plus models",
+        "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "news",
+        "summary": "Netflix described consolidating inference onto one platform that serves about one million requests per second across more than 300 models. Its changes included moving inference out of the JVM, replacing its Switchboard router with Lightbulb, and using Kubernetes for models too large for one eight-GPU node.",
+        "why": "Use this as a design reference when planning model routing and scaling: a single serving platform can span many models, but oversized models may need a separate multi-node path."
+      }
+    ],
+    "also": []
+  }
+}
