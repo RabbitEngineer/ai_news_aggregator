@@ -1,0 +1,47 @@
+{
+  "tldr": [
+    "SK hynix says it has begun mass production of eight-layer HBM4E, a development to watch for its potential effect on accelerator memory supply.",
+    "Google is adding safeguards to Gemini 4 models to prevent their use in weakening widely used cryptography."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "SK hynix starts mass production of eight-layer HBM4E memory",
+        "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+        "tag": "news",
+        "summary": "SK hynix says it has started mass-producing its eight-layer HBM4E chip, the first HBM4E product from any chipmaker to reach that stage.",
+        "why": "Track this as a possible shift in accelerator memory supply, but don't assume it changes Azure GPU availability or pricing until vendors announce products and capacity."
+      },
+      {
+        "title": "Google adds Gemini safeguards against weakening cryptography",
+        "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+        "tag": "security",
+        "summary": "Google is rolling out safeguards for Gemini 4 Carbon and Gemini 4 Neon intended to prevent their use in breaking widely used cryptography.",
+        "why": "If you depend on these models for security research or sensitive workflows, check whether the safeguards change the capabilities your use case relies on."
+      }
+    ],
+    "also": [
+      {
+        "title": "AI-assisted hackers reportedly target more than 50 Chinese payment firms",
+        "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+        "summary": "A report says attackers using AI tools targeted settlement accounts at more than 50 Chinese payment firms, with at least one company losing several million yuan."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Charter is an open-source agent builder positioned as a Dify alternative",
+        "url": "https://charterhq.io/",
+        "tag": "new",
+        "summary": "Charter lets users draft agents from text or voice prompts, keeps their configuration, versions and tests in Git, and says agents start in shadow mode with sensitive actions requiring human approval. It is an early Show HN project, with no evidence here of broad adoption.",
+        "why": "Consider a small trial if you need version-controlled agent definitions and approval gates; validate operational maturity before relying on it in production."
+      }
+    ],
+    "also": []
+  }
+}
