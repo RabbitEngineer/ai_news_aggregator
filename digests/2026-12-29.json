@@ -1,0 +1,56 @@
+{
+  "tldr": [
+    "Azure SQL Database’s previewed one-click Hyperscale upgrade path could simplify migration assessment, but it is still a preview.",
+    "Researchers say they took control of Amazon’s Health AI assistant through prompts; the reported issues have been fixed, but the incident highlights the need for controls outside the model.",
+    "Anthropic removed a Claude Desktop component after it was found collecting extensive device information without users being told."
+  ],
+  "azure": {
+    "top": [
+      {
+        "title": "Azure previews a one-click SQL Database Hyperscale upgrade",
+        "url": "https://azure.microsoft.com/updates?id=583246",
+        "tag": "preview",
+        "summary": "A new SSMS experience offers an end-to-end path to assess SQL Server databases for Hyperscale readiness and upgrade them to Azure SQL Database Hyperscale.",
+        "why": "If you are planning a SQL migration, evaluate this preview as a possible way to streamline readiness checks and upgrades, but validate it before making it part of a production migration plan."
+      }
+    ],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Researchers report taking control of Amazon’s Health AI assistant",
+        "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+        "tag": "security",
+        "summary": "Researchers said they used plain-English prompts to take control of Amazon’s Health AI assistant, which handles access to medical records and prescriptions. Amazon has fixed the reported issues and disputes the researchers’ characterization of their severity.",
+        "why": "For any agent that can access sensitive data or take actions, keep authorization checks outside the model and test how untrusted prompts affect its behavior."
+      },
+      {
+        "title": "Anthropic removes Claude Desktop component that collected device data",
+        "url": "",
+        "tag": "security",
+        "summary": "Anthropic removed an undisclosed Claude Desktop module after a developer found it making 153 native system queries about a user’s PC; the discovery prompted backlash over unannounced device inspection.",
+        "why": "If you approve desktop AI clients for engineering teams, review what device data they collect and whether that behavior is disclosed to users."
+      }
+    ],
+    "also": [
+      {
+        "title": "Ansible Galaxy reports a breach of its automation workflow registry",
+        "url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+        "summary": "Ansible Galaxy, a registry used to share infrastructure automation workflows, disclosed a breach discovered two days earlier, raising concern about the integrity of shared automation content."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Claude-generated CI checks caught 40% of a project’s past bugs",
+        "url": "https://thenewstack.io/claude-generated-ci-checks/",
+        "tag": "performance",
+        "summary": "Claude Code creator Boris Cherny asked Claude to review a project’s bug history and write CI checks intended to prevent recurrences; the checks covered 40% of past bugs overnight, short of the 90% target.",
+        "why": "Consider testing this workflow against your own resolved defects: converting past failures into automated checks can prevent regressions, but the reported result is a single project’s experience, not a general guarantee."
+      }
+    ],
+    "also": []
+  }
+}
