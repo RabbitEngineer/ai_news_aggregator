@@ -1,0 +1,47 @@
+{
+  "tldr": [
+    "Google says attackers stole code for its Gemini 4 Carbon and Hydrogen models; the report does not say the models themselves were released.",
+    "OpenCode 2.7 changes agent permissions, while a patched Vercel AI SDK bug could stall Node.js health checks for eight seconds before a model call."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Hackers stole code for Google’s Gemini Carbon and Hydrogen models",
+        "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+        "tag": "security",
+        "summary": "Google says attackers stole code for Gemini 4 Carbon and its efficiency-optimized Hydrogen model. The report does not say the models or their weights were released.",
+        "why": "Treat this as a reminder to review model-supply-chain and data-handling risks, but don’t assume stolen code means a self-hostable model is available."
+      }
+    ],
+    "also": [
+      {
+        "title": "US lawmakers call major tech CEOs to testify on AI regulation",
+        "url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+        "summary": "Democratic lawmakers have called Sam Altman, Dario Amodei, Elon Musk and other tech CEOs to testify about AI regulation on February 9."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "OpenCode 2.7 changes agent permissions when shell access is blocked",
+        "url": "https://thenewstack.io/opencode-code-mode-api/",
+        "tag": "release",
+        "summary": "OpenCode 2.7 introduces a permission change that affects what its coding agent can do even when shell access is blocked.",
+        "why": "Review your agent sandbox and permission assumptions; blocking shell access alone may no longer describe the agent’s full capability boundary."
+      },
+      {
+        "title": "A Vercel AI SDK bug could stall Node.js health checks for 8 seconds",
+        "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+        "tag": "news",
+        "summary": "A bug in Vercel’s open-source AI SDK could let one chat request stall a Node.js health check for eight seconds before the model was called; Vercel has patched it.",
+        "why": "Check whether affected SDK versions are in your services, since an AI request could make a healthy Node.js process appear unresponsive to health checks."
+      }
+    ],
+    "also": []
+  }
+}
