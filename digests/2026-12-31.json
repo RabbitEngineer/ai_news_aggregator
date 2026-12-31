@@ -1,0 +1,73 @@
+{
+  "tldr": [
+    "AI data-center power demand is becoming a material infrastructure constraint, with one project expected to use three times New Orleans’ annual electricity.",
+    "SK hynix plans nearly $7 billion in ASML equipment purchases over two years, a major bet on expanding AI-chip manufacturing capacity.",
+    "A ByteDance agent security fix reportedly never made it into the affected npm packages, so deployed package versions may still need checking."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "A Louisiana AI data center could use three times New Orleans’ electricity",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "tag": "news",
+        "summary": "The Verge’s year-in-review reports that Meta’s planned $27 billion Louisiana data center was expected to consume three times the electricity used annually by New Orleans; utility Entergy planned three gas plants to meet demand.",
+        "why": "Treat power availability and utility commitments as first-order site-selection and capacity-planning constraints for large AI deployments."
+      },
+      {
+        "title": "SK hynix plans nearly $7 billion in ASML chipmaking equipment",
+        "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+        "tag": "news",
+        "summary": "SK hynix said it intends to spend about $6.954 billion on ASML chipmaking equipment over the next two years to expand manufacturing capacity for AI-driven demand.",
+        "why": "This is a substantial capacity expansion, but it takes time to translate into supply; don’t assume near-term GPU availability or pricing will ease."
+      },
+      {
+        "title": "Nvidia-backed neoclouds face a potentially turbulent 2027",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "tag": "news",
+        "summary": "The Verge reports that neocloud providers built around renting Nvidia compute may face a difficult 2027, despite Nvidia’s investments in companies including CoreWeave, Crusoe, Lambda, and Nebius.",
+        "why": "When choosing a GPU host, weigh provider financing and long-term capacity commitments alongside hourly rates and hardware specs."
+      }
+    ],
+    "also": [
+      {
+        "title": "FBI reportedly investigating theft of code from Google Gemini models",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "summary": "The FBI is reportedly investigating a cyberattack that let attackers steal code from two recently released Gemini models, while Google works with the agency on the case."
+      },
+      {
+        "title": "US agencies identify cryptographic algorithms they consider most exposed to AI discoveries",
+        "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+        "summary": "Five US agencies, including NSA, CISA, and NIST, named cryptographic algorithms they believe could be most at risk from mathematical discoveries by frontier AI labs."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "ByteDance agent vulnerability fix reportedly never reached npm packages",
+        "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+        "tag": "security",
+        "summary": "A security fix ByteDance merged on GitHub nearly six months ago reportedly did not reach the latest npm versions of two bundled MCP servers, leaving the published packages exposed to the flaw.",
+        "why": "Check whether your builds use the affected packages and verify the actual published versions contain the fix before relying on the upstream GitHub change."
+      },
+      {
+        "title": "TestMu launches hosted sandbox for agents to use real devices and desktops",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "new",
+        "summary": "TestMu Embody gives coding and testing agents access to real iOS and Android devices, emulators, simulators, and macOS and Linux desktops through a hosted sandbox.",
+        "why": "If you test agents that interact with device interfaces, compare this hosted device access with the cost and operational burden of maintaining your own test-device farm; the announcement alone does not establish adoption or reliability."
+      }
+    ],
+    "also": [
+      {
+        "title": "Telegram changed the license for its speech-recognition library",
+        "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+        "summary": "Telegram changed the license for its speech-recognition library three weeks after a developer offered the maintainer a share of revenue for using it in an AI desktop assistant."
+      }
+    ]
+  }
+}
