@@ -1,0 +1,58 @@
+{
+  "tldr": [
+    "A ChatGPT Desktop bug reportedly sent some users’ code to OpenAI; a patch is available, so verify the app is updated before using it with sensitive work.",
+    "Google is doubling Gemini 3.8 Flash and 3.6 Flash API prices, making a fresh cost comparison worthwhile if you use them as alternatives to Azure-hosted models.",
+    "ATIF 2.0 adds richer records of agent runs, but limited native support and unfinished OpenTelemetry mapping mean interoperability is still early."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "ChatGPT Desktop bug reportedly sent users’ code to OpenAI",
+        "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+        "tag": "security",
+        "summary": "A bug in ChatGPT Desktop caused some users’ data, including code, to be sent to OpenAI without permission. OpenAI released a patch after the issue was reported.",
+        "why": "Verify the desktop app is patched and avoid sending sensitive code through it until your team confirms the fix."
+      }
+    ],
+    "also": [
+      {
+        "title": "New state technology laws take effect across the US",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "summary": "New state rules address topics including social media feeds for children, frontier AI transparency, undisclosed AI deepfakes and energy costs."
+      },
+      {
+        "title": "FCC approves plan for 88,000 AI data-center satellites",
+        "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+        "summary": "The FCC approved Starcloud’s plan to launch 88,000 low-Earth-orbit satellites for its proposed orbital data-center business."
+      },
+      {
+        "title": "Enterprise interviews question how much control sovereign AI delivers",
+        "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+        "summary": "Interviews with seven enterprise buyers found that data residency alone may not prevent provider lockout, withheld software updates or unexpected agent costs."
+      }
+    ]
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Google will double Gemini Flash API prices",
+        "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+        "tag": "pricing",
+        "summary": "Google is set to double API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday; the report says one affected workload could cost an extra $67,500 per month.",
+        "why": "Recalculate costs for Gemini-based workloads and compare alternatives before relying on these models for high-volume traffic."
+      },
+      {
+        "title": "ATIF 2.0 expands its format for recording agent runs",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "tag": "release",
+        "summary": "Google and Harbor released ATIF 2.0, adding append-only event streaming, normalized tool calls and linked subagent histories. Only three agents currently convert natively, OpenTelemetry mapping is unfinished, and Harbor plans to make v2 the default on April 1, 2027.",
+        "why": "If you are choosing an agent-tracing format, assess whether these richer run records help your debugging needs, but do not assume broad tool or OpenTelemetry compatibility yet."
+      }
+    ],
+    "also": []
+  }
+}
