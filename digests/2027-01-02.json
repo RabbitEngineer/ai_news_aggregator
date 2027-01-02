@@ -1,0 +1,41 @@
+{
+  "tldr": [
+    "Anthropic says it sent Claude chat titles and location data to Sift for more than two years, a reminder to verify what data AI vendors share with subprocessors.",
+    "A reported Codex desktop analytics bug exposed seven private credentials; review whether the app is used in environments with sensitive local development data."
+  ],
+  "azure": {
+    "top": [],
+    "also": []
+  },
+  "general": {
+    "top": [
+      {
+        "title": "Anthropic says Claude chat titles and location data went to Sift",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "tag": "security",
+        "summary": "Anthropic says it unintentionally sent Claude chat titles and location data to fraud-prevention provider Sift for more than two years, and acknowledged Sift did not need all of that data.",
+        "why": "When assessing AI vendors, check what conversation metadata and location information they share with subprocessors, not just what the main service retains."
+      },
+      {
+        "title": "Plaud says a hacker may have accessed AI recorder data",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "tag": "security",
+        "summary": "Plaud disclosed a breach in which a hacker may have accessed users’ recordings, transcripts, and AI summaries.",
+        "why": "Treat recordings and model-generated summaries as sensitive data when setting retention, access controls, and vendor requirements for AI services."
+      }
+    ],
+    "also": []
+  },
+  "tooling": {
+    "top": [
+      {
+        "title": "Codex desktop analytics bug reportedly exposed seven credentials",
+        "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+        "tag": "security",
+        "summary": "The New Stack reports that a researcher found seven private credentials left the computer after typing “hi” into OpenAI’s Codex desktop app; OpenAI has begun deleting more than six months of local code changes the app mistakenly collected.",
+        "why": "Check whether Codex desktop is used on machines with secrets or sensitive repositories, and review its data collection and credential-handling behavior before broader deployment."
+      }
+    ],
+    "also": []
+  }
+}
